@@ -13,7 +13,7 @@ This page explains what information Far & Dear uses, where it goes, and the choi
 
 **Your places stay on your phone**
 
-The places you save (their names, notes and coordinates), your journey log, your unlocked signs and your settings are stored only on your device. I do not receive them.
+The places you save (their names, notes, coordinates, and any memory photo or date you add), your journey log, your unlocked signs and your settings are stored only on your device. I do not receive them.
 
 If Android's automatic backup is turned on for your Google account, Android may back up this data to your Google account and restore it when you reinstall the app or move to a new phone. This backup is managed by Google under your Google account settings, not by me.
 
@@ -23,10 +23,10 @@ With your permission, the app uses your device's location while it is open (fore
 
 **Information sent to other services so the app can work**
 
-* **Weather (MET Norway).** Only when you open "their sky" for a saved place, the app requests that place's weather from the Norwegian Meteorological Institute (api.met.no). The request contains the place's coordinates (rounded to 4 decimal places) and the app name. It does not contain your own location, the place's name or any identifier. You can turn this off in Settings ("Weather on their sky"). [MET Norway terms](https://api.met.no/doc/TermsOfService)
+* **Weather (MET Norway).** While you are looking at a saved place, the app requests that place's weather, which it shows as the sky behind the signpost, from the Norwegian Meteorological Institute (api.met.no). The request contains the place's coordinates (rounded to 4 decimal places) and the app name. It does not contain your own location, the place's name or any identifier. You can turn this off in Settings ("Their weather in the sky"). [MET Norway terms](https://api.met.no/doc/TermsOfService)
 * **Address search and place names.** Searching for an address and showing a place name use your phone's built-in Android geocoder, which may send the search text or coordinates to Google to look them up.
 * **Map.** The map you use to place a pin is provided by Google Maps. [Google Privacy Policy](https://policies.google.com/privacy)
-* **Photos.** If you choose a photo for a share card, it is read from your device and combined into an image on your device. It is only sent somewhere if you share it yourself.
+* **Photos.** If you add a memory photo to a place, a copy is kept in the app's storage on your device and shown beside the signpost. If you choose a photo for a share card, it is read from your device and combined into an image on your device. Photos are not sent to me or to any service; a share card is only sent somewhere if you share it yourself.
 
 **Advertising, analytics and crash reports**
 
