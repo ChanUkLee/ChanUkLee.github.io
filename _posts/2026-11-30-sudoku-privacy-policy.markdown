@@ -13,7 +13,7 @@ This page explains what information the app uses, where it goes, and the choices
 
 **Your puzzles and records stay on your phone**
 
-The puzzle you are solving, your records (solved puzzles, times, mistakes and hints used) and your settings (highlight options, sound) are stored only on your device. I do not receive them.
+The puzzle you are solving, your records (solved puzzles, times, mistakes and hints used) and your settings (highlight options, sound, language) are stored only on your device. I do not receive them.
 
 If Android's automatic backup is turned on for your Google account, Android may back up this data to your Google account and restore it when you reinstall the app or move to a new phone. This backup is managed by Google under your Google account settings, not by me.
 
@@ -25,7 +25,7 @@ The app uses internet access (for ads and analytics). It does not use your locat
 
 The app shows ads and uses third-party services that may collect information used to identify you, such as the Advertising ID and device information:
 
-* [AdMob](https://support.google.com/admob/answer/6128543) — ads. The app shows a banner ad at the bottom of the screen. Where required (for example in the EEA and UK, and some US states) you are asked for consent through Google's consent message, and you can change your choice later in Settings ("광고 개인정보 설정").
+* [AdMob](https://support.google.com/admob/answer/6128543) — ads. The app shows a banner ad at the bottom of the screen. Where required (for example in the EEA and UK, and some US states) you are asked for consent through Google's consent message, and you can change your choice later in Settings ("Ad privacy settings" / "광고 개인정보 설정").
 * [Google Analytics for Firebase](https://firebase.google.com/policies/analytics) — anonymous usage events such as "the app was opened". They do not include your name, contacts or location.
 
 **Security**
