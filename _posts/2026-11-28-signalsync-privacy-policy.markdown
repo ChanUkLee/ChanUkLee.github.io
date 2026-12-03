@@ -26,6 +26,7 @@ The game uses internet access (for ads, analytics and crash reports) and vibrati
 The game shows ads and uses third-party services that may collect information used to identify you, such as the Advertising ID and device information:
 
 * [AdMob](https://support.google.com/admob/answer/6128543) — ads. The game shows rewarded ads only when you choose to watch one (for example "Watch ad to continue"), and occasionally a full-screen ad between runs. Where required (for example in the EEA and UK, and some US states) you are asked for consent through Google's consent message, and you can change your choice later in Options ("Privacy & ads").
+* [Google Play Age Signals](https://developer.android.com/google/play/age-signals) — in regions where the law requires app stores to share a user's age range (for example Texas, and California and Brazil from January 2027), the game asks Google Play for your age range when it starts. If you are under 18, the game asks AdMob to treat its ad requests as directed to children and to show only ads suitable for all ages. The game does not ask in other regions, and it does not store your age range or send it anywhere else.
 * [Google Analytics for Firebase](https://firebase.google.com/policies/analytics) — anonymous gameplay events such as "a run started", "a run ended at stage 5", "an upgrade was bought" or "a rewarded ad was watched". They are used to balance the game. They do not include your name, contacts or location.
 * [Firebase Crashlytics](https://firebase.google.com/support/privacy/) — crash reports.
 
@@ -49,7 +50,7 @@ Signal Sync: Swipe Defense is not directed at children under 13. I do not knowin
 
 I may update this Privacy Policy from time to time. I will post any changes on this page.
 
-This policy is effective as of 2026-11-28.
+This policy is effective as of 2026-12-03.
 
 **Contact Us**
 
