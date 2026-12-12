@@ -33,6 +33,7 @@ YumYum Hero is designed to be used by children together with their parents, and 
 The app shows ads and uses these third-party services:
 
 * [AdMob](https://support.google.com/admob/answer/6128543) — child-directed, non-personalized ads. AdMob may collect limited device information (such as device type, operating system and an approximate location based on the IP address) to deliver ads and prevent fraud.
+* [Google Play Age Signals](https://developer.android.com/google/play/age-signals) — in regions where the law requires app stores to share a user's age range (for example Texas, and California and Brazil from January 2027), the app asks Google Play for the age range when it starts. Because every ad in this app is already requested as child-directed and limited to general audiences, the answer does not change the ads. The app does not ask in other regions, and it does not store the age range or send it anywhere else.
 * [Firebase Crashlytics](https://firebase.google.com/support/privacy/) — crash reports.
 
 **Log Data**
@@ -51,7 +52,7 @@ Deleting a hero in the app removes the hero from your device. Uninstalling the a
 
 I may update this Privacy Policy from time to time. I will post any changes on this page.
 
-This policy is effective as of 2026-11-29.
+This policy is effective as of 2026-12-12.
 
 **Contact Us**
 
