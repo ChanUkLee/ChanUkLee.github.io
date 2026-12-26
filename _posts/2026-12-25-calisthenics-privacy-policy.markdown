@@ -17,9 +17,10 @@ These are stored on your device, and I do not receive them:
 
 * the reps and seconds you log, your best results and the days you worked out
 * the equipment you have, the plan for today and the reps and sets you choose
-* your settings (rest time, sound, vibration, color theme, language)
+* your settings (rest time, sound, vibration, color theme, language, workout reminder days and time)
+* the model you pick to show the moves (male or female) and your body weight, only if you choose to enter them
 
-The app does not ask for your name, age, height, weight or any medical information, and it does not read data from other health apps or sensors.
+The app does not ask for your name, age, height or any medical information, and it does not read data from other health apps or sensors.
 
 Your records leave your phone only in these cases:
 
@@ -34,6 +35,7 @@ The app uses your phone's text-to-speech engine to make the countdown voice. It 
 
 * Internet and network state: for ads, usage statistics and crash reports.
 * Vibration, foreground service and keeping the phone awake: so that the rest countdown keeps running and can alert you when the screen is off.
+* Notifications and running at startup: for the rest countdown and for workout reminders. Reminders are off until you turn them on, and they are scheduled on your phone.
 * Advertising ID and Android ad services: for ads and measuring them.
 
 The app does not ask for your location, camera, microphone, contacts or access to all your files. It can read only a file that you pick yourself when you import records.
@@ -44,7 +46,7 @@ The app uses these Google services. They may collect information that can identi
 
 * [AdMob](https://support.google.com/admob/answer/6128543): ads. AdMob collects your IP address (which can be used to estimate your general location), your interactions with the app and ads, diagnostic information, and device identifiers, for advertising, analytics and fraud prevention. Ads start only after you finish your first workout. There are no ads while you are working out. Where required (for example in the EEA and UK, and some US states) you are asked for consent through Google's consent message, and you can change your choice later in Settings ("Ad privacy settings").
 * [Google Play Age Signals](https://developer.android.com/google/play/age-signals): after you finish your first workout, the app asks Google Play whether you are in a region where the law requires app stores to share a user's age range. Only there, it asks for your age range. If you are under 18, the app asks AdMob to treat its ad requests as directed to children and to show only ads suitable for all ages. The app does not store your age range or send it anywhere else.
-* [Google Analytics for Firebase](https://firebase.google.com/policies/analytics): usage statistics. It is off in regions where consent is required (for example the EEA and UK). Elsewhere the app sends these events: first setup finished (whether you entered your current level or skipped it), workout started (number of moves), workout ended (number of sets, time taken, whether you finished the plan), and unlock test finished (which move, whether you passed). The service also collects basic information by itself, such as app opens, device model, OS version, language and approximate region. The reps, seconds and best results you log are not sent.
+* [Google Analytics for Firebase](https://firebase.google.com/policies/analytics): usage statistics. It is off in regions where consent is required (for example the EEA and UK). Elsewhere the app sends these events: first setup finished (whether you entered your current level or skipped it), workout started (number of moves), workout ended (number of sets, time taken, whether you finished the plan), and unlock test finished (which move, whether you passed). The service also collects basic information by itself, such as app opens, device model, OS version, language and approximate region. The reps, seconds, best results and body weight you log, and the model you pick, are not sent.
 * [Firebase Crashlytics](https://firebase.google.com/support/privacy): crash reports (device model, OS version, the state of the app when it crashed) so that I can fix bugs.
 
 **How long data is kept**
