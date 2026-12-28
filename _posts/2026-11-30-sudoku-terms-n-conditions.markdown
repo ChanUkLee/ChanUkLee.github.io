@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: redirect
 title:  "[Learn Sudoku] Terms & Conditions"
 date:   2026-11-30 00:00:00 +0900
 categories: terms n conditions
@@ -43,4 +43,4 @@ These terms and conditions are effective as of 2026-11-30.
 
 **Contact Us**
 
-If you have any questions or suggestions about these Terms and Conditions, contact me at chanuklee0227@gmail.com.
+If you have any questions or suggestions about these Terms and Conditions, contact me at myvader1987@gmail.com.

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% assign target = "https://myvader1987.github.io" | append: page.url %}
+<title>{{ page.title | default: site.title | escape }}</title>
+<link rel="canonical" href="{{ target }}">
+<meta http-equiv="refresh" content="0; url={{ target }}">
+</head>
+<body>
+<p>This page has moved to <a href="{{ target }}">{{ target }}</a>.</p>
+{{ content }}
+</body>
+</html>

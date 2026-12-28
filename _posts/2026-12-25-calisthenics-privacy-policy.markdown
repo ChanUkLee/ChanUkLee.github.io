@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: redirect
 title:  "[Baremoves / 맨몸운동 루틴] Privacy Policy"
 date:   2026-12-25 00:00:00 +0900
 categories: privacy policy
@@ -80,4 +80,4 @@ This policy is effective as of 2026-12-25.
 
 **Contact Us**
 
-Developer: Vader87. If you have any questions or suggestions about this Privacy Policy, contact me at chanuklee0227@gmail.com.
+Developer: Vader87. If you have any questions or suggestions about this Privacy Policy, contact me at myvader1987@gmail.com.

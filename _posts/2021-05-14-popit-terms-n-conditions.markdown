@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: redirect
 title:  "[Pop It] Terms & Conditions"
 date:   2021-05-14 00:00:00 +0900
 categories: terms n conditions
@@ -39,4 +39,4 @@ These terms and conditions are effective as of 2021-05-14
 
 **Contact Us**
 
-If you have any questions or suggestions about my Terms and Conditions, do not hesitate to contact me at chanuklee0227@gmail.com.
+If you have any questions or suggestions about my Terms and Conditions, do not hesitate to contact me at myvader1987@gmail.com.

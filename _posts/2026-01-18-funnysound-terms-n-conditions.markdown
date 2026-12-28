@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: redirect
 title:  "[Funny Sound] Terms & Conditions"
 date:   2026-01-18 00:00:00 +0900
 categories: terms n conditions
@@ -39,4 +39,4 @@ These terms and conditions are effective as of 2026-01-18.
 
 **Contact Us**
 
-If you have any questions or suggestions about my Terms and Conditions, do not hesitate to contact me at chanuklee0227@gmail.com.
+If you have any questions or suggestions about my Terms and Conditions, do not hesitate to contact me at myvader1987@gmail.com.

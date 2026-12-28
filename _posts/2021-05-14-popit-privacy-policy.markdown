@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: redirect
 title:  "[Pop It] Privacy Policy"
 date:   2021-05-14 00:00:00 +0900
 categories: privacy policy
@@ -68,4 +68,4 @@ This policy is effective as of 2021-05-14
 
 **Contact Us**
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at chanuklee0227@gmail.com.
+If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at myvader1987@gmail.com.

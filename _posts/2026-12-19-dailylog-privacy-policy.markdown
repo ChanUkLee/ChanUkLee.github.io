@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: redirect
 title:  "[My Question Journal] Privacy Policy"
 date:   2026-12-19 00:00:00 +0900
 categories: privacy policy
@@ -61,4 +61,4 @@ This policy is effective as of 2026-12-19.
 
 **Contact Us**
 
-If you have any questions or suggestions about this Privacy Policy, contact me at chanuklee0227@gmail.com.
+If you have any questions or suggestions about this Privacy Policy, contact me at myvader1987@gmail.com.
